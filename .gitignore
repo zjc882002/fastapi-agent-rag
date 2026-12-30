@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.idea/
+.pytest_cache/
+.env
+logs/
+.workbuddy/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+memory/chroma/
+backups/
+docs/
+config/config.yaml

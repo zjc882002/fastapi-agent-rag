@@ -1,0 +1,15 @@
+# 本地验证过的 Python 3.11 依赖
+DBUtils==3.2.0
+fastapi==0.138.0
+httpx==0.28.1
+chromadb==1.5.9
+langchain-chroma==1.1.0
+langchain-core==1.4.7
+langchain-ollama==1.1.0
+langchain-text-splitters==1.1.2
+pydantic==2.13.4
+PyMySQL==1.2.0
+python-multipart==0.0.32
+PyYAML==6.0.3
+redis==3.5.3
+uvicorn==0.40.0
